@@ -14,6 +14,8 @@ This is the repository for team ANSAE in the IBM Call for Code focusing on menta
 * [Mental health score summary for US](https://data.xprize.org/xprize_covid_19/5f3f2f97feab4464986e48d5): A dataset on how locations in the US compare in terms of mental health resources and care.
 * [Synthea Fake Patient Data](https://data.xprize.org/xprize_covid_19/5eb44f30d4a21b08f4ae20c0): Simulated patient data for Covid-19 that is free from all privacy restrictions
 * [America's Health Rankings: Mental Health Indicators](https://data.xprize.org/xprize_covid_19/5f3f2f97feab4464986e48d5): A dataset pre-COVID on adults with serious thoughts of suicide, youth with severe major depressive episode, and mental health workforce availability
+* [US county health rankings]
+(https://data.xprize.org/xprize_covid_19/5e94c17192a5305798752c46): A dataset comparing county demographic statistics ranging from death rates to financial difficulties.
 
 ## Interview Questions:
 * MAKE SURE TO OBTAIN CONSENT. Participants should be aware that topics could potentially be triggering, that participation is completely optional, and that they can stop at any time.
