@@ -24,6 +24,8 @@ This is the repository for team ANSAE in the IBM Call for Code focusing on menta
 * Did being ill/quarantined have an effect on your mental health? If so, how did it affect you? (subjective and/or official diagnosis)
 * What was the greatest struggle(s) you faces while isolated?
 * What was the most helpful thing(s) that got you through the experience?
+* Did your illness or quarantine affect your coping mechanisms?
+* Did your illness/quarantine affect your thoughts, opinions, or feelings about yourself?
 * What was your experience in interacting with family and friends?
 * Were your interactions with others affected, and if so, how?
 * What was your experience in interacting with work? the healthcare system?
