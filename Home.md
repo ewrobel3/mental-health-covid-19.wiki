@@ -19,11 +19,14 @@ This is the repository for team ANSAE in the IBM Call for Code focusing on menta
 ## Interview Questions:
 * MAKE SURE TO OBTAIN CONSENT. Participants should be aware that topics could potentially be triggering, that participation is completely optional, and that they can stop at any time.
 * When were you infected/quarantined?
-* How did you isolate or quarantine?
-* What kind of support, if any, did you receive from family or friends?
-* What kind of support, if any, did you receive from work? the healthcare system?
-* What effect did being ill/quarantined have on your mental health? (subjective and/or official diagnosis)
-* What was the greatest struggle you faces while isolated?
-* What was the most helpful thing that got you through the experience?
+* Roughly where were you located at the time of your quarantine or isolation? (state, city, urban/rural, college campus, etc)
+* How did you isolate or quarantine (home environment)?
+* Did being ill/quarantined have an effect on your mental health? If so, how did it affect you? (subjective and/or official diagnosis)
+* What was the greatest struggle(s) you faces while isolated?
+* What was the most helpful thing(s) that got you through the experience?
+* What was your experience in interacting with family and friends?
+* Were your interactions with others affected, and if so, how?
+* What was your experience in interacting with work? the healthcare system?
+* On a scale of 1-5, how much support did you feel you received compared to how much you needed? (1 representing much less support than needed, 5 representing much more support than needed). How does this compare with how much support you normally receive in your daily life?
 
 
